@@ -1,0 +1,83 @@
+# ---------- Branding ----------
+server-name: "HEARTFALL"
+tagline: "Every death costs everyone."
+server-ip: "play.yourserver.net"   # shown at the bottom of the scoreboard
+
+# ---------- Worlds ----------
+hub-world: "hub"        # lobby world (created by /heartfall createhub)
+play-world: "world"     # your survival world
+auto-load-hub-world: true
+hub-time: 18000         # fixed time in the hub (18000 = midnight, 13000 = dusk)
+
+# ---------- Shared hearts ----------
+start-hearts: 30
+hearts-per-new-player: 2
+death-cooldown-seconds: 30
+last-stand-threshold: 5
+combat-log-counts-as-death: true
+
+# ---------- Bots (chat bots with random ranks) ----------
+bots:
+  auto-spawn: 6             # bots created at startup
+  max: 40
+  tag: "[BOT]"              # shown before bot names/chat so players aren't misled; "" hides it
+  chat-interval-seconds: 5  # how often the bots roll to talk
+  chat-chance: 0.5          # chance one bot says something on each roll
+  churn-chance: 0.04        # chance a bot "leaves" and a new one "joins" on each roll
+  ranks:                    # "Name:color:weight" (higher weight = more common)
+    - "Survivor:gray:40"
+    - "Scavenger:green:25"
+    - "Wayfinder:aqua:15"
+    - "Architect:light_purple:10"
+    - "Warden:gold:6"
+    - "Legend:red:4"
+  names:
+    - CreeperChaser
+    - Nova_Mining
+    - pixelPanda
+    - DeepslateDan
+    - Voidwalker77
+    - Sarah_Builds
+    - ironclad_ben
+    - LunaCraft
+    - TNT_Tom
+    - BlockBaron
+    - MossyMike
+    - Frostbyte
+    - Zephyr_MC
+    - CobbleKing
+    - StarlitSam
+    - RedstoneRae
+    - KelpKid
+    - Obsidian_Olly
+    - ThunderFox
+    - PocketPeter
+    - AmberAxe
+    - MuddyBoots
+    - QuartzQuinn
+    - LavaLarry
+    - SilkTouchSue
+    - GlowSquidGus
+    - NetheriteNan
+    - BoatBandit
+    - Wandering_Wes
+    - HeartHoarder
+  messages:
+    - "we're at {hearts} hearts, nobody do anything dumb"
+    - "who has spare iron?"
+    - "found diamonds at y=-58, come help"
+    - "please stop swimming in lava"
+    - "building a base near spawn, want to join?"
+    - "that collapse was loud"
+    - "trading cooked beef for torches"
+    - "rip, someone just fell"
+    - "anyone up for a boss run?"
+    - "careful at night, creepers everywhere"
+    - "gg, that was close"
+    - "{hearts} hearts left, we got this"
+  last-stand-messages:
+    - "LAST STAND. nobody die, please"
+    - "only {hearts} hearts left, stay alive!!"
+    - "stay near spawn, do NOT fight anything"
+    - "we can do this, slow and careful"
+    - "if you die we all pay for it, be careful"

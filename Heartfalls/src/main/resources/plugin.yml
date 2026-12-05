@@ -1,0 +1,30 @@
+name: Heartfall
+version: 1.0.0
+main: gg.heartfall.Heartfall
+# Set for Paper 1.21.4
+api-version: "1.21"
+description: Every death costs everyone. Shared heart pool + lobby hub + tab + scoreboard.
+commands:
+  hearts:
+    description: View or manage the shared heart pool
+    usage: /hearts [blame|add|remove|set|newseason]
+  hub:
+    description: Go to the lobby hub
+    aliases: [lobby]
+    usage: /hub
+  play:
+    description: Drop into the world
+    usage: /play
+  heartfall:
+    description: Heartfall admin tools
+    usage: /heartfall <createhub|sethub|reload>
+  bots:
+    description: Spawn or remove chat bots
+    usage: /bots <spawn [n]|clear|list>
+permissions:
+  heartfall.admin:
+    description: Manage hearts and the hub
+    default: op
+  heartfall.build:
+    description: Build/break in the hub and keep your gamemode there
+    default: op
