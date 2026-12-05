@@ -15,7 +15,7 @@
          Paper 1.21.x -> java 21, paper.version 1.21.8-R0.1-SNAPSHOT (use your exact version)
          If you change java.version, also change java-version in .github/workflows/build.yml -->
 <java.version>21</java.version>
-<paper.version>1.21.8-R0.1-SNAPSHOT</paper.version>
+<paper.version>1.21.4-R0.1-SNAPSHOT</paper.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
 
